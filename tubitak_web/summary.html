@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Proje Özeti</title>
+        <link rel="stylesheet" href="css/mainstyle.css">
+    </head>
+    <body>
+        <section class="hero">
+            <div class="main-container">
+                <h1>PROJE ÖZETİ</h1>
+                <div class="nav-menu">
+                    <a href="index.html" class="btn">Anasayfa</a>
+                    <a href="aboutus.html" class="btn">Hakkımızda</a>
+                    <a href="summary.html" class="btn">Proje Özeti</a>
+                    <a href="members.html" class="btn">Ekip Üyeleri</a>
+                    <a href="publications.html" class="btn">Yayınlar</a>
+                    <a href="contact.html" class="btn">İletişim</a>
+                </div>
+            </div>
+        </section>
+        <section class="summary-container">
+            <div class="container">
+                <h4 class="container-title">Sorun ve İhtiyaç</h4>
+                <p>Güneş panellerinin enerji verimliliği, panellerde kullanılan güneş hücrelerinin sağlıklı çalışmasına doğrudan bağlıdır. Hücre hasarları, verimliliği olumsuz etkileyen en önemli faktörlerden biridir. 
+                    Bu hasarların tespitinde EL (Elektrolüminesans) cihazları yaygın olarak kullanılmaktadır. Üretim hattında tecrübeli mühendisler, EL görüntülerini klasik görüntü işleme yöntemleriyle değerlendirerek hasar tespiti yapmaktadır. Ancak bu süreç, 
+                    insan hatasına açık olup yanlış teşhislerin enerji üretim verimliliğini düşürme riski vardır.
+
+                    Mevcut çalışmalarda kullanılan veri setleri; hasar türü çeşitliliği ve örneklem sayısı bakımından sınırlıdır. Bu durum, geliştirilen tekniklerin doğruluğunu ve genellenebilirliğini kısıtlamaktadır. 
+                    Literatürde, özellikle transformer tabanlı modellerle ve geniş veri setleriyle yapılan çalışmalara ihtiyaç duyulmaktadır. Bu proje, bu eksikliği gidermek amacıyla tasarlanmıştır.</p>
+                <h4 class="container-title">Projenin Katkısı ve Çözümün Uygulanması</h4>
+                <p>Proje kapsamında, Adıyaman’da faaliyet gösteren bir güneş paneli üretim tesisinden elde edilecek EL görüntülerinden oluşan özgün bir veri seti oluşturulacaktır. Veri seti, beş farklı hasar türü ve 
+                    sağlıklı hücreler olmak üzere altı sınıf içerecektir. Panel görüntülerindeki hücreler, görüntü bölütleme teknikleriyle ayrıştırılacak; ardından ön eğitimli derin öğrenme modelleri ve transformer tabanlı modeller kullanılarak test edilecektir. Elde edilen bulgular ışığında, 
+                    parametre sayısı düşük, hafif, hızlı ve yüksek doğrulukta çalışan yeni bir derin öğrenme modeli geliştirilecektir. Bu model, EL cihazına entegre edilerek üretim hattında gerçek zamanlı hasar tespiti yapabilecek şekilde kullanılacaktır.</p>
+                <h4 class="container-title">Verilerin EL Cihazından Elde Edilmesi</h4>
+                <p>EL cihazı karanlık ortamda güneş paneline ters akım ve voltaj ile panel üzerinde parlaması ile sağlanır. Bu esnada 3 adet CDD kamera ile parlama sonucundaki panel görüntüsü kaydedilmektedir. Bu görüntüler radyolojik görüntülere benzer şekilde siyah beyaz tonda olmaktadır. 
+                    [23] Şekil.6’da elde edilen örnek bir panel görüntüsü yer almaktadır. Firmanın üretim hattındaki EL makinesinden elde edilen ölçümler firmanın depolama cihazına günlük olarak yedeklenmektedir. Öncelikle bu havuzdaki görüntülerden ayıklama yapılacak; eğer elde edilen ölçümlerden istenen veri seti büyüklüğü elde edilemez veya bazı sınıflarda eksik görüntü olduğu görülürse 6 ay boyunca veriler toplanacaktır.
+
+                Görüntüler ID numarası ile sistemde kaydedilmektedir. Üretim hattında tecrübeli operatörlerin hasarlı olarak belirlediği panel ID’leri ayrıştırılacaktır. Hedef olarak toplamda en az 10.000 hasarlı görüntü toplanacağı ve Malzeme Hatası, Finger Hataları, Mikro Çatlaklar, İletken şerit ile Hücre Arası Temassızlık, Elektrik yalıtımlı hücre parçaları, sağlıklı hücre olmak üzere 6 farklı sınıfı kapsayacağı hedeflenmektedir.
+
+                Firmanın görüntü havuzunda 4 ve 5 busbarlı, 60 veya 72’li hücrelerden oluşan EL görüntüleri yer almaktadır. Hâlihazırda üretim hattında da 5 busbar 72 hücreli panel ile üretim yapılmaktadır. Üretim hattında günlük 30 adet hasarlı panel görüntüsü elde edileceği düşünülmektedir. Ayrıca 6 ayda 5400 yeni hasarlı görüntü elde edileceği tahmin edilmektedir.</p>
+            </div>
+        </section>
+
+        <footer class="footer">
+            <div class="footer-container">
+                
+               <div class="footer-logos">
+                    <a href="https://tubitak.gov.tr/tr" class="footer-logo-link" target="_blank" rel="noopener">
+                        <img src="img/tubitak_logo.png" alt="TÜBİTAK Logo" class="footer-logo">
+                    </a>
+                </div>
+                
+                <div class="footer-contact">
+                    <p>Konum: Adıyaman Üniversitesi Mühendislik Fakültesi, Türkiye</p>
+                    <p>Email: <a href="mailto:fdogan@adiyaman.edu.tr">fdogan@adiyaman.edu.tr</a></p>
+                </div>
+
+                <div class="footer-logos">
+                    <a href="https://adiyaman.edu.tr/" class="footer-logo-link" target="_blank" rel="noopener">
+                        <img src="img/adyulogo.png" alt="Adıyaman Üniversitesi Logo" class="footer-logo">
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 Adıyaman Üniversitesi | Tüm Hakları Saklıdır</p>
+            </div>
+        </footer>
+    </body>
+    <script src="script.js"></script>
+</html>
